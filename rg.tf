@@ -4,7 +4,7 @@ terraform {
     organization = "KK123"
 
     workspaces {
-      name = "localfile123"
+      name = "localfile1234"
     }
   }
 }
@@ -22,7 +22,7 @@ provider "azurerm" {
 }
 
 variable "rgname" {
-  default = "terraformrg-new"
+  default = "terraformrg-new1"
 }
 variable "location" {
   default = "west us 2"
